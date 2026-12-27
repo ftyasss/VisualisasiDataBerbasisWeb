@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard Titik Panas Karhutla Indonesia</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+  <h1>Titik Panas Indikasi Karhutla di Indonesia</h1>
+  <p>Data deteksi satelit NASA per tahun, bulan, dan provinsi</p>
+  <label>Rentang waktu
+    <select id="rentang">
+      <option value="3">3 tahun</option>
+      <option value="5">5 tahun</option>
+      <option value="10" selected>10 tahun</option>
+    </select>
+  </label>
+  <p id="status">Memuat data…</p>
+  <input type="file" id="berkas" accept=".csv" hidden>
+</header>
+
+<div class="kartu">
+  <div>Total titik panas<b id="total">-</b></div>
+  <div>Tahun puncak<b id="tahun">-</b></div>
+  <div>Bulan puncak<b id="bulan">-</b></div>
+  <div>Provinsi teratas<b id="provinsi">-</b></div>
+</div>
+
+<main>
+  <section class="lebar"><h2>Titik panas per tahun</h2><div class="grafik"><canvas id="line"></canvas></div></section>
+  <section class="lebar"><h2>Titik panas per bulan</h2><div class="grafik"><canvas id="musim"></canvas></div></section>
+  <section><h2>10 provinsi teratas</h2><div class="grafik"><canvas id="bar"></canvas></div></section>
+  <section><h2>Persentase per provinsi</h2><div class="grafik"><canvas id="pie"></canvas></div></section>
+</main>
+
+<footer>Sumber: Kaggle, Indonesia Fire Hotspots (NASA FIRMS, daily), CC BY 4.0. Batas provinsi: geoBoundaries. Titik panas belum tentu kebakaran.</footer>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
