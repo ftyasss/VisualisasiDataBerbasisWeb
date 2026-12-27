@@ -27,7 +27,7 @@ Dashboard juga menyajikan ringkasan berupa total titik panas, tahun puncak, bula
 HTML, CSS, JavaScript, Chart.js, dan PapaParse.
 
 ## Tautan Aplikasi
-https://GANTI-DENGAN-LINK-VERCEL-KAMU.vercel.app
+(https://visualisasidataberbasisweb-psi.vercel.app)
 
 ## Referensi:
 - Katadata: https://katadata.co.id/ekonomi-hijau/ekonomi-sirkular/6a8470c75e6ce/karhutla-2026-lebih-luas-dari-2023-dan-2019-el-nino-terkuat-mengintai
