@@ -27,7 +27,10 @@ Dashboard juga menyajikan ringkasan berupa total titik panas, tahun puncak, bula
 HTML, CSS, JavaScript, Chart.js, dan PapaParse.
 
 ## Tautan Aplikasi
-(https://visualisasidataberbasisweb-psi.vercel.app)
+https://visualisasidataberbasisweb-psi.vercel.app/
+
+## Hasil Pengamatan
+Pada rentang 2017–2026 tercatat 2.021.611 titik panas. Jumlah tertinggi terjadi pada tahun 2026, meskipun datanya belum satu tahun penuh. Secara bulanan, puncaknya ada pada bulan September, dan provinsi dengan titik panas terbanyak adalah Kalimantan Tengah.
 
 ## Referensi:
 - Katadata: https://katadata.co.id/ekonomi-hijau/ekonomi-sirkular/6a8470c75e6ce/karhutla-2026-lebih-luas-dari-2023-dan-2019-el-nino-terkuat-mengintai
