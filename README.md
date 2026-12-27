@@ -30,9 +30,12 @@ HTML, CSS, JavaScript, Chart.js, dan PapaParse.
 https://visualisasidataberbasisweb-psi.vercel.app/
 
 ### Tampilan Dashboard
-![Tampilan desktop](dashboard1.png)
-![Tampilan desktop](dashboard2.png)
+### Desktop
+![Tampilan desktop 1](desktop1.png)
+![Tampilan desktop 2](desktop2.png)
 
+### Smartphone
+<img src="Smartphone1.jpeg" alt="Tampilan smartphone 1" width="250"> <img src="Smartphone2.jpeg" alt="Tampilan smartphone 2" width="250"> <img src="Smartphone3.jpeg" alt="Tampilan smartphone 3" width="250">
 ## Hasil Pengamatan
 Pada rentang 2017–2026 tercatat 2.021.611 titik panas. Jumlah tertinggi terjadi pada tahun 2026, meskipun datanya belum satu tahun penuh. Secara bulanan, puncaknya ada pada bulan September, dan provinsi dengan titik panas terbanyak adalah Kalimantan Tengah.
 
